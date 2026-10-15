@@ -1081,3 +1081,7 @@ Sources:
 - [Vercel React Best Practices](https://vercel.com/blog/introducing-react-best-practices)
 - [AI SDK Agent Documentation](https://sdk.vercel.ai/docs/foundations/agents)
 - [Agent Skills Standard](https://agentskills.io)
+
+## Reuse first
+
+Before adding code, tables or concepts, first check whether existing code can be reused or removed, or concepts condensed. Prefer extending what already exists over building parallel copies. Report net lines added or removed in the PR description. (See `.cursor/rules/reuse-first.mdc`.)
