@@ -64,3 +64,4 @@ Curated from multiple Indie Hackers posts and launchwhere.com.
 **Week 2:** Indie Hackers, begin Reddit engagement
 **Week 3:** Reddit post (if established), paid ads test
 **Week 4:** Evaluate, decide scale/kill
+- **[RankInPublic](https://rankinpublic.xyz/agents)** (DR 55, free) — Keyless Agent Submission API (`POST https://rankinpublic.xyz/api/agent/submit`) and zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`). Optional free DR 55 dofollow upgrade via homepage badge or social post.
